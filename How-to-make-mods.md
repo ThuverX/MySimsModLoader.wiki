@@ -85,7 +85,7 @@ And loading a savefile you should see that the texture was replaced!
 
 ![image](https://github.com/user-attachments/assets/e1ed8421-8a42-4751-bb5e-84d20c0a9b1e)
 
-Congrats on making your first texture replacement mod! Continue reading if you also want to new Lua code.
+Congrats on making your first texture replacement mod! Continue reading if you also want to add new Lua code.
 
 ### 3.2 Lua hook
 
