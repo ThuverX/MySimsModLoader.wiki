@@ -126,7 +126,7 @@ if Player then
     end)
 end
 ```
-We add the function called in between the `function(self)` and `end` to say. Run this once the hook run. And then we just call `DisplayMessage` with our title and message.
+We add the function call in between the `function(self)` and `end` to say: Run this once the hook runs. And then we just call `DisplayMessage` with our title and message.
 
 There's just one last thing we need to do now. And that's register the hook with mod loader.
 Open up your Mod XML and add these lines
