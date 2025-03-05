@@ -53,7 +53,7 @@ Lets go through a full example, I'll be replacing the grass in the game with thi
 And I've added this texture to the assets folder as `grass.dds`. Now to replace the grass we will need the key of the original key asset.
 This may sound a bit confusing, but keys are basically file names and extensions, but represented by numbers.
 
-Getting these keys is more difficult and the [Editor](https://github.com/ThuverX/MySimsEditor)https://github.com/[ThuverX/MySimsEditor](https://github.com/ThuverX/MySimsEditor) tries to make this easier, but since it isn't released yet we will use [MorcuTool](https://github.com/Olivercomet/MorcuTool).
+Getting these keys is more difficult and the [Editor](https://github.com/ThuverX/MySimsEditor) tries to make this easier, but since it isn't released yet we will use [MorcuTool](https://github.com/Olivercomet/MorcuTool).
 
 > This tutorial won't go into using MorcuTool. As it will soon become obsolete.
 
