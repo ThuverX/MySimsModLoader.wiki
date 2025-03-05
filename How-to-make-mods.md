@@ -7,7 +7,7 @@ Creating mods for the modloader is easy. This document will go into how to creat
 2. Create a `mod.xml` inside this folder
 
 ## 2. The Mod XML
-Edit the `mod.xml` with your favorite text editor, I'm using [VSCode](https://code.visualstudio.com/)
+Edit the `mod.xml` with your favorite text editor, I'm using [VSCode](https://code.visualstudio.com/).
 The Mod XML contains all the info that a mod needs to work, who made it, what files to load and which hooks to load. We'll get into those later.
 For now you can copy and paste this file and editor from there:
 ```xml
