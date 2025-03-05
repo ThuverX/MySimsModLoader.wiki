@@ -57,7 +57,7 @@ Getting these keys is more difficult and the [Editor](https://github.com/ThuverX
 
 > This tutorial won't go into using MorcuTool. As it will soon become obsolete.
 
-Once you have found the key for the texture you want to replace, in my case `0x00000000!0x00000000EE93FAC8` it may be in a different format. `0x00000000EE93FAC8` is the important part. Its the instance, basically the file name, while `0x00000000` is the group, or the folder its in. In this case its in no folder.
+Once you have found the key for the texture you want to replace, in my case it's: `0x00000000!0x00000000EE93FAC8`. It may be in a different format. `0x00000000EE93FAC8` is the important part. Its the instance, basically the file name, while `0x00000000` is the group, or the folder its in. In this case it's in no folder.
 
 Then we can add the replacer to our XML like this:
 ```diff
@@ -70,7 +70,7 @@ Then we can add the replacer to our XML like this:
     </Assets>
 </Mod>
 ```
-We add a replacer element, give it the key of the grass file. We know it's a DDS file so we set that too. Then lastly we set it to the name of the file we want to replace it with. Notice that we started it with `assets/` this may seem optional but it is not. The game will only every load files from the folder you set in the `Assets` element and nothing else.
+We add a Replacer element, give it the key of the grass file. We know it's a DDS file so we set that too. Then lastly we set it to the name of the file we want to replace it with. Notice that we started it with `assets/` this may seem optional but it is not. The game will only ever load files from the folder you set in the `Assets` element and nothing else.
 
 You have no successfully replaced a texture. Copy the mod folder to your mods folder, that should be in `MySims/bin/mods`. Place it next to the Base mod:
 
